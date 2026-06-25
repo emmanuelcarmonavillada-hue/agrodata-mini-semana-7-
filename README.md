@@ -1,13 +1,13 @@
-# AgroData Mini Pro – Analizador de datos semanales
+# AgroData Mini Pro - Analizador de datos semanales
 
-Mini proyecto profesional en Python orientado a ciencia de datos básica aplicada al contexto rural.
-Incluye un CSV sin filas repetidas, una base SQLite, visualizaciones con matplotlib, reportes y análisis por consola.
+Mini proyecto en Python orientado a análisis básico de datos aplicado al contexto rural.
+Incluye un CSV sin filas repetidas, una base SQLite, visualizaciones con `matplotlib`, reportes y análisis por consola.
 
 ## ¿Qué incluye?
 - Dataset CSV con 520 filas únicas.
-- Base de datos SQLite con restricción UNIQUE (finca_id, semana).
-- Script principal listo para abrir en VS Code.
-- Gráficos con matplotlib.
+- Base de datos SQLite con restricción `UNIQUE (finca_id, semana)`.
+- Script principal listo para ejecutar en VS Code o desde la terminal.
+- Gráficos con `matplotlib`.
 - Exportación de reporte TXT y ranking CSV.
 - Documentación técnica y esquema de base de datos.
 
@@ -65,3 +65,6 @@ Además, SQLite refuerza esto con:
 ```sql
 UNIQUE (finca_id, semana)
 ```
+
+## Nota
+Si la base SQLite no existe, el script la crea automáticamente usando los datos del CSV.
